@@ -268,3 +268,13 @@ p { margin: 0; }
 .pricing-note { margin-top: 28px; max-width: 720px; color: var(--ink-2); font-size: 1rem; }
 @media (min-width: 881px) { .price-card h3 { min-height: 2.7em; } }
 @media (max-width: 880px) { .pricing { grid-template-columns: 1fr; } }
+
+/* Services & Pricing detail (2026-12-22) */
+.pricing-detail .price-card .pc-meta { margin: 18px 0 0; display: grid; gap: 12px; }
+.pricing-detail .pc-meta div { padding-top: 12px; box-shadow: inset 0 1px 0 rgba(20,20,24,.08); }
+.pricing-detail .pc-meta dt { font-size: .82rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); }
+.pricing-detail .pc-meta dd { margin: 4px 0 0; color: var(--ink); font-size: 1rem; }
+.pricing-detail .pc-meta .price { display: block; margin: 0 0 2px; font-size: 1.4rem; }
+.pricing-sub { margin: 56px 0 20px; font-size: 1.35rem; }
+.pricing-note a { color: inherit; }
+.footer-grid li strong { font-weight: 600; }
